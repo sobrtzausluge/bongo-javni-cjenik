@@ -58,7 +58,6 @@ Epson ecotank L3276 A4 C11CJ67436 home 3u1;240.00;194.00;240.00
 Epson ecotank L3270 A4 C11CJ67434 home 3u1;234.00;199.00;234.00
 Samsung Galaxy A17 4GB/128GB, crni;199.00;;199.00
 Samsung Galaxy A17 4GB/128GB, sivi;199.00;159.00;199.00
-Samsung Galaxy A17 8GB/256GB, crni;355.00;299.00;355.00
 SEB Rowenta sušilo za kosu CV5830F0;42.00;37.00;42.00
 SEB Rowenta sušilo za kosu CV5831F0;33.00;;33.00
 SEB Tefal mikser HT310838;33.50;29.90;
@@ -171,7 +170,7 @@ Xiaomi Pad 6 6GB/128GB sivi;399.00;379.00;
 Xiaomi Pad 6 6GB/128GB zlatni;399.00;389.00;
 "Apple 11"" iPad (A16) Wi-Fi 128GB - Silver";559.00;;
 "Apple 11"" iPad (A16) Wi-Fi 128GB - Plavi";559.00;;
-"Apple 11"" iPad (A16) Wi-Fi 128GB - Pink";559.00;;
+"Apple 11"" iPad (A16) Wi-Fi 128GB - Pink";559.00;;559.00
 Xiaomi Redmi Pad SE 8.7 4GB/64GB sivi;139.00;;
 Xiaomi Redmi Pad SE 8.7 4GB/64GB plavi;139.00;115.00;
 Huawei Watch GT 5 Pro 46mm Black (Vili-B29F);399.00;;399.00
@@ -1370,9 +1369,8 @@ DI Znaš li tko si?, društvena igra;15.30;;15.30
 DI Znaš li tko si?, društvena igra Junior;15.30;;15.30
 DI, društvena igra, Super Doctor;13.20;12.50;13.20
 GAMES Pictonary Air 2, društvena igra;43.35;37.60;43.35
-PC MSG Gamer R5 a135;1299.00;1199.00;1299.00
 PC LN Legion T5 30AGB10, 90YJ009UXT;3315.00;;3162.00
-PC LN LOQ Tower 26ADR10, 91DF007HSC;1429.00;;1429.00
+PC LN LOQ Tower 26ADR10, 91DF007HSC;1429.00;1369.00;1429.00
 PC AC Revo Box AI Mini RB102-LNL;1162.00;;
 PC AIO AC Aspire C24-2G, DQ.BPREX.001;1035.00;;
 PC AIO HP 32-c1011ny, D86B4EA;2717.00;;
@@ -1425,10 +1423,9 @@ Pametni sat Huawei Watch GT 5 46mm Black (Vili-B19F);279.00;209.00;
 Pametni sat Huawei Watch GT6 Purple 41mm (Konsu-B19FC);259.00;189.00;
 Pametni sat Huawei Watch Fit 4 crni (Seiya-B19F);169.00;139.00;
 "BLACKVIEW Tab 20 4/64 GB WiFi, 10.1"" HD (800x1280) IPS, 5MP/8MP, DokeOS P 4.1, + preklopna torbica, bez adaptera, plavi";129.99;109.99;
-"BLACKVIEW Tab 60 4/128 GB, 10.1"" HD (800x1280) IPS, 5MP/8MP, WiFi, DokeOS P 30, + preklopna torbica, zaštita za staklo, bez adaptera, sivi";129.99;109.99;
+"BLACKVIEW Tab 60 4/128 GB, 10.1"" HD (800x1280) IPS, 5MP/8MP, WiFi, DokeOS P 30, + preklopna torbica, zaštita za staklo, bez adaptera, sivi";139.99;129.90;139.99
 "BLACKVIEW Tab 60 PRO 8/128 GB LTE, 10.1"" HD (800x1280) IPS, 5MP/8MP, WiFi, DokeOS_P 4.0 + preklopna torbica, 3.5mm slušalice, bežična tipkovnica, bežičan miš, stylus olovka, s adapterom, sivi";223.60;;
 "BLACKVIEW Tab 60 PRO 8/128 GB LTE, 10.1"" HD (800x1280) IPS, 5MP/8MP, WiFi, DokeOS_P 4.0 + preklopna torbica, 3.5mm slušalice, bežična tipkovnica, bežičan miš, stylus olovka, s adapterom, plavi";223.60;;
-"BLACKVIEW Tab 16 Pro 4G LTE 8/256 GB, 11"" FHD (1200x1920) IPS, 8MP/13MP, WiFi, Android 14, + preklopna torbica, zaštita za staklo, stylus pen, bez adaptera, sivi";228.60;;
 LEGO® ICONS 10327 Dina: Atreides Royal Ornithopter;164.99;;
 LEGO® TECHNIC™ 42160 Audi RS Q e-tron;169.99;;
 LEGO® HARRY POTTER™ 76419 Dvorac Hogwarts™ i okolina;169.99;;
@@ -1436,7 +1433,6 @@ LEGO® TECHNIC™ 42176 Trkaći auto Porsche GT4 e-Performance;169.99;159.60;169
 LEGO® DUPLO® 10965 zabava u kadi: plutajući životinjski vlak;19.95;;
 Dječji pametni sat Botslab Kids Watch E3 PRO Blue;99.00;79.90;99.00
 Dječji pametni sat Botslab Kids Watch E3 PRO Pink;99.00;79.90;99.00
-Dječji pametni sat Botslab 360 Kids Watch E3 Pink;88.00;69.90;88.00
 Dječji pametni sat CELLY GPS roza;79.90;59.90;79.90
 Dječji pametni sat CELLY GPS plavi;79.90;59.90;79.90
 Torba školska Belmil classy beautiful flowers 403-13/AG/10;77.50;64.60;77.50
@@ -1479,7 +1475,7 @@ Ruksak Swiss Only putni 25x20x40cm crni SO-130-BLACK;37.00;;
 "Wenger torba ženska Motion 15.6"" Vertical Tote, crna";75.80;;
 "Wenger torba ženska Motion Deluxe 15.6"", crna";69.75;;
 "Wenger torba BQ Slimcase Notebook za prijenosnike do 16"", crna";26.70;;
-"Monitor 32"" AOC Q32V4-32, IPS, QHD, zvučnici";232.00;185.00;232.00
+"Monitor 32"" AOC Q32V4-32, IPS, QHD, zvučnici";232.00;;232.00
 LEGO® FRIENDS 42644 Kamion sa sladoledom u Heartlakeu;20.99;;
 LEGO® FRIENDS 42647 Paisleyina soba;20.99;17.60;
 LEGO® DISNEY PRINCESS™ 43260 Vaianina zabava na otoku;20.99;;
@@ -1638,21 +1634,21 @@ Cratos Business Value Plus - AMD Ryzen 3 3200G, 16GB DDR4, 1TB NVMe SSD, Radeon 
 Cratos Business Value Classic - AMD Ryzen 3 3200G, 16GB DDR4, 512GB NVMe SSD, Radeon Graphics, Windows 11 Pro;629.00;;629.00
 Cratos Business Value v1 Plus - AMD Ryzen 5 3400G, 16GB DDR4, 1TB NVMe SSD, Radeon Graphics, FreeDOS;629.00;;629.00
 Cratos Business Starter v0_1 - Intel i3-14100, 16GB DDR4, 512GB NVMe SSD, Intel UHD, FreeDOS;629.00;;629.00
-Cratos Business Starter v1_1 Lite - Intel i3-14100, 8GB DDR4, 512GB NVMe SSD, Intel UHD, Windows 11 Professional;629.00;;629.00
-Cratos Modern Office Basic - AMD Ryzen 5 8500G, 8GB DDR5, 512 GB NVMe SSD, Radeon Graphics, FreeDOS;639.00;;639.00
+Cratos Business Starter v1_1 Lite - Intel i3-14100, 8GB DDR4, 512GB NVMe SSD, Intel UHD, Windows 11 Professional;629.00;589.00;629.00
+Cratos Modern Office Basic - AMD Ryzen 5 8500G, 8GB DDR5, 512 GB NVMe SSD, Radeon Graphics, FreeDOS;659.00;619.00;639.00
 Cratos Business Starter v0_1 - Intel i3-14100F, 16GB DDR4, 512GB NVMe SSD, Nvidia GT730 2GB, FreeDOS;659.90;;659.90
-Cratos Classy Suit Lite - AMD Ryzen 5 8600G, 8GB DDR5, 512GB NVMe SSD, Radeon Graphics, FreeDOS;699.00;;699.00
+Cratos Classy Suit Lite - AMD Ryzen 5 8600G, 8GB DDR5, 512GB NVMe SSD, Radeon Graphics, FreeDOS;729.00;679.00;699.00
 Cratos Business Starter v2 - Intel i5-14400, 16GB DDR4, 512GB NVMe SSD, Intel UHD, FreeDOS;699.00;639.00;699.00
 Cratos Business Starter v1_1 - Intel i3-14100, 16GB DDR4, 512GB NVMe SSD, Intel UHD, Windows 11 Professional;709.00;669.00;709.00
 Cratos Mirage - AMD Ryzen 5 7500F, 16GB DDR5, 1TB NVME SSD, RTX 5060 TI 16GB, FreeDOS;2197.00;2099.00;2197.00
-Cratos Spark - Intel i5-12400F, 16GB DDR4, 1TB NVMe SSD, RTX 3050 6GB, FreeDOS;1149.00;1065.00;1099.00
+Cratos Spark - Intel i5-12400F, 16GB DDR4, 1TB NVMe SSD, RTX 3050 6GB, FreeDOS;1149.00;;1099.00
 Cratos Typhoon - Ryzen 7 7800X3D, 32GB DDR5, 1TB NVMe SSD, RTX 5070 TI 16GB, FreeDOS;3759.00;3659.00;3759.00
 Cratos Firenze - Intel i5-14400F, 16GB DDR4, 1TB NVMe SSD, RX 9060 XT 16GB, FreeDOS;1828.00;1759.00;1828.00
 Cratos Optima Gamer Plus - AMD Ryzen 5 5600X, 16GB DDR4, 512GB NVMe SSD, RX 9060 XT 16GB, FreeDOS;1711.00;1599.00;1711.00
 Cratos Great Island - Intel i7-14700F, 16GB DDR4, 1TB NVMe SSD, RX 9060 XT 16GB, FreeDOS;2099.00;1999.00;2099.00
 Cratos Calamity Max - Intel Core i7-14700F, 16GB DDR4, 1TB NVMe SSD, RX 9070 16GB, FreeDOS;2311.00;2211.00;2311.00
 Cratos Calamity - Intel Core i5-14400F, 16GB DDR4, 1TB NVMe SSD, RX 9070 16GB, FreeDOS;2029.00;1899.00;2029.00
-Cratos Ownage - AMD Ryzen 5 5600, 16GB DDR4, 1TB NVMe SSD, RX 9070 16GB, FreeDOS;1681.00;1581.00;1681.00
+Cratos Ownage - AMD Ryzen 5 5600, 16GB DDR4, 1TB NVMe SSD, RX 9070 16GB, FreeDOS;1681.00;;1681.00
 Cratos Wave - AMD Ryzen 5 5600X, 8GB DDR4, 1TB NVMe SSD, RTX 5060 8GB, FreeDOS;1511.00;1369.00;1511.00
 Cratos Game Ready - AMD Ryzen 5 5500, 16GB DDR4, 1TB NVMe SSD, RTX 5060 8GB, Windows 11 Professional;1605.00;1449.00;1605.00
 Cratos Eclipse - Intel i5-14400F, 16GB DDR4, 1TB NVMe SSD, RTX 5060 8GB, FreeDOS;1621.00;1469.00;1621.00
@@ -1790,8 +1786,7 @@ Royal Beauty -  Pro Lab maska za lice - protiv bora;2.78;;2.78
 VIVAX HOME kuhinjska napa CHO-60BI100T X;126.00;;126.00
 "Televizor HISENSE 40A5S 2026, 101,6 cm (40""), Hi-QLED, FHD, Smart TV, VIDAA OS";309.00;239.00;309.00
 "Televizor HISENSE 40A4S 2026, 101,6 cm (40""), DLED, FHD, Smart TV, VIDAA OS";269.00;229.00;269.00
-"TV TCL 40S5K, 101.6cm (40""), QLED, FHD SMART TV, GOOGLE TV";299.00;239.00;299.00
-"Televizor HISENSE 32A5S 2026, 81,3 cm (32""), Hi-QLED, FHD, Smart TV, VIDAA OS";269.00;199.00;269.00
+"Televizor HISENSE 32A5S 2026, 81,3 cm (32""), Hi-QLED, FHD, Smart TV, VIDAA OS";269.00;215.00;269.00
 "Televizor SAMSUNG QE65S83HAEXXH 2026, 164 cm (65""), OLED, Smart TV, Tizen OS";1919.00;;1919.00
 "Televizor HISENSE 65E7S 2026, 165,1 cm (65""), Hi-QLED, 4K UHD, Smart TV, VIDAA OS";719.00;;719.00
 "Televizor LG OLED55C61LA 2026, 139,7 cm (55""), OLED, 4K UHD 120 Hz, Smart TV, webOS";1499.00;;1499.00
@@ -1808,11 +1803,11 @@ VIVAX HOME kuhinjska napa CHO-60BI100T X;126.00;;126.00
 "Televizor SAMSUNG UE43M70HAUXXH 2026, 109 cm (43""), Mini LED, 4K UHD, Smart TV, Tizen OS";459.00;;459.00
 "Televizor HISENSE 58A6S 2026, 147,3 cm (58""), DLED, 4K UHD, Smart TV, VIDAA OS";499.00;449.00;499.00
 "Televizor HISENSE 43E7S 2026, 109,2 cm (43""), Hi-QLED, 4K UHD, Smart TV, VIDAA OS";399.00;;399.00
-"Televizor HISENSE 55U7S PRO 2026, 139,7 cm (55""), ULED Mini LED, 4K UHD, Smart TV, VIDAA OS";899.00;799.00;899.00
+"Televizor HISENSE 55U7S PRO 2026, 139,7 cm (55""), ULED Mini LED, 4K UHD, Smart TV, VIDAA OS";899.00;769.00;899.00
 "Televizor SAMSUNG UE50M70HAUXXH 2026, 127 cm (50""), Mini LED, 4K UHD, Smart TV, Tizen OS";499.00;;499.00
-"Televizor HISENSE 50E7S 2026, 126 cm (50""), Hi-QLED, 4K Ultra HD 60 Hz, Smart TV, VIDAA OS";449.00;;449.00
-"Televizor HISENSE 50E7S PRO 2026, 127 cm (50""), Hi-QLED, 4K UHD, Smart TV, VIDAA OS";549.00;349.00;549.00
-"Televizor HISENSE 50A7S 2026, 127 cm (50""), Hi-QLED, 4K UHD, Smart TV, VIDAA OS";549.00;469.00;549.00
+"Televizor HISENSE 50E7S 2026, 126 cm (50""), Hi-QLED, 4K Ultra HD 60 Hz, Smart TV, VIDAA OS";449.00;379.00;449.00
+"Televizor HISENSE 50E7S PRO 2026, 127 cm (50""), Hi-QLED, 4K UHD, Smart TV, VIDAA OS";549.00;455.00;549.00
+"Televizor HISENSE 50A7S 2026, 127 cm (50""), Hi-QLED, 4K UHD, Smart TV, VIDAA OS";549.00;389.00;549.00
 MON 24 AS VY249HF-W FHD IPS HDMI 100 Hz;123.00;103.00;123.00
 VIVAX HOME perilica rublja WFL-120716SSI;299.00;277.00;299.00
 VIVAX HOME perilica rublja WFL-120815BDSI;389.00;357.00;369.00
@@ -1825,7 +1820,7 @@ Nintendo Switch 2 Console - Legend Of Zelda 40th Anniversary Edition G/R;639.00;
 Logitech G305 LIGHTSPEED, bežični, optički miš, 12000dpi, crni, USB (910-005282);69.99;39.99;69.99
 "Televizor SAMSUNG UE55M70HAUXXH 2026, 139 cm (55""), Mini LED, 4K UHD, Smart TV, Tizen OS";549.00;409.00;549.00
 Philips 32PHS6050/12 TV, 2K LED TV;229.00;199.00;239.00
-"Televizor 55QNED8MB6C 2026, 139,7 cm (55""), QNED, 4K UHD, Smart TV, webOS";569.00;489.00;569.00
+"Televizor 55QNED8MB6C 2026, 139,7 cm (55""), QNED, 4K UHD, Smart TV, webOS";569.00;499.00;569.00
 Zvučnik prijenosni bluetooth JBL GRIP ljubičasti;99.99;66.99;99.99
 MSI PRO H610M-E, Intel H610, LGA 1700, DDR5, mATX, 7D48-019R;78.00;;78.00
 ASUS TUF GAMING B850M-PLUS WIFI7, AMD B850, AM5, DDR5, mATX, 90MB1MU0-M0EAY0;265.00;;265.00
@@ -1853,19 +1848,19 @@ VIVAX HOME hladnjak CF-259ELF S;428.00;398.00;428.00
 VIVAX HOME hladnjak CF-174ELF S;376.00;;376.00
 VIVAX HOME perilica rublja WFL-120716DSSI;368.00;309.00;368.00
 Samsung monitor LS32BG750NPXEN;983.00;916.00;983.00
-Samsung monitor LS27F434UAUXEN;214.00;179.00;214.00
+Samsung monitor LS27F434UAUXEN;214.00;189.00;214.00
 Samsung monitor LS43FM702UUXDU;559.00;439.00;569.00
 Samsung monitor LS32DM702UUXDU;417.00;372.00;417.00
 Samsung monitor LS43DM702UUXDU;604.00;599.00;604.00
-Samsung monitor LS27FM500EUXDU;260.00;179.00;260.00
+Samsung monitor LS27FM500EUXDU;260.00;199.00;260.00
 Samsung monitor LS32HG730SUXEN;949.00;869.00;949.00
 "Samsung TV 55"" Neo QLED QN80H 4K Samsung Vision AI Smart TV (2026)";1069.00;730.00;1069.00
 "Samsung TV 65"" Micro RGB R95H 4K Samsung Vision AI Smart TV (2026)";2106.00;;2106.00
 "Samsung TV 55"" OLED S90H 4K Samsung Vision AI Smart TV (2026)";1772.00;1322.00;1772.00
 "Samsung TV 43"" The Frame LS03HE 4K Samsung Vision AI Smart TV (2026)";926.00;779.00;926.00
 "Samsung TV 65"" The Frame LS03HA 4K Samsung Vision AI Smart TV (2026)";1739.00;1391.00;1739.00
-"Samsung TV 65"" Crystal UHD U8000H 4K Samsung Vision AI Smart TV (2026) UE65U8072HUXXH";709.00;479.00;709.00
-"Samsung TV 50"" Neo QLED QN80H 4K Samsung Vision AI Smart TV (2026) QE50QN80HAUXXH";699.00;;699.00
+"Samsung TV 65"" Crystal UHD U8000H 4K Samsung Vision AI Smart TV (2026) UE65U8072HUXXH";709.00;547.00;709.00
+"Samsung TV 50"" Neo QLED QN80H 4K Samsung Vision AI Smart TV (2026) QE50QN80HAUXXH";699.00;639.00;699.00
 "LG televizor 50"" 50NANO81A3A";469.00;399.00;469.00
 Samsung Soundbar B serije HW-B400F;169.00;99.00;169.00
 Samsung Soundbar Q serije HW-Q800H;699.00;439.00;699.00
