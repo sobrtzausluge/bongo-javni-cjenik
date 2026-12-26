@@ -1,5 +1,9 @@
 [
   {
+    "datum": "2026-12-26",
+    "datoteka": "arhiva/cjenik-2026-12-26.csv"
+  },
+  {
     "datum": "2026-12-25",
     "datoteka": "arhiva/cjenik-2026-12-25.csv"
   },
@@ -94,9 +98,5 @@
   {
     "datum": "2026-11-27",
     "datoteka": "arhiva/cjenik-2026-11-27.csv"
-  },
-  {
-    "datum": "2026-11-26",
-    "datoteka": "arhiva/cjenik-2026-11-26.csv"
   }
 ]
